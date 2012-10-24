@@ -1,10 +1,10 @@
-
 ***
 *Shouters / Listeners*
 
 Shouters are fired when certain events happen in Jaws, and allow Listeners to subscribe to these events. Below is a list of current event Shouters:
 
-<pre><code>Core            onAddComment
+<pre><code>
+Core            onAddComment
 Core            onDeleteComment
 Core            onUpdateComment
 Core            onAddUser
@@ -31,119 +31,9 @@ Core            onUpdateContent
 Core            onRemoveContent
 Core            onBeforeShouterCalled
 Core            onShouterCalled
+</code></pre>
 
-Ads             onAddAdParent
-Ads             onDeleteAdParent
-Ads             onUpdateAdParent
-Ads             onAddAd
-Ads             onDeleteAd
-Ads             onUpdateAd
-Ads             onAddAdBrand
-Ads             onDeleteAdBrand
-Ads             onUpdateAdBrand 
-
-Blog            onAddBlogCategory
-Blog            onDeleteBlogCategory
-Blog            onUpdateBlogCategory
-Blog            onAddBlog
-Blog            onDeleteBlog
-Blog            onUpdateBlog
-Blog            onAddBlogTrackback
-Blog            onDeleteBlogTrackback
-Blog            onUpdateBlogTrackback           
-
-Calendar        onDeleteCalendar
-Calendar        onUpdateCalendar
-Calendar        onAddCalendarEvent
-Calendar        onDeleteCalendarEvent
-Calendar        onUpdateCalendarEvent
-Calendar        onAddCalendarRecurringEvent
-Calendar        onDeleteCalendarRecurringEvent
-Calendar        onUpdateCalendarRecurringEvent
-
-CustomPage      onAddPage
-CustomPage      onUpdatePage
-CustomPage      onDeletePage
-CustomPage      onAddPagePost
-CustomPage      onUpdatePagePost
-CustomPage      onDeletePagePost
-CustomPage      onAddPageSection
-CustomPage      onUpdatePageSection
-CustomPage      onDeletePageSection
-
-Ecommerce       onAddEcommerceOrder
-Ecommerce       onDeleteEcommerceOrder
-Ecommerce       onUpdateEcommerceOrder
-Ecommerce       onAddEcommerceShipping
-Ecommerce       onDeleteEcommerceShipping
-Ecommerce       onUpdateEcommerceShipping
-Ecommerce       onAddEcommerceTax
-Ecommerce       onDeleteEcommerceTax
-Ecommerce       onUpdateEcommerceTax
-Ecommerce       onBeforeAddToCart
-Ecommerce       onAddToCart
-Ecommerce       onBeforeCheckout
-Ecommerce       onCheckout
-Ecommerce       onBeforeUpdateEcommerceSettings
-
-FlashGallery    onAddFlashGallery
-FlashGallery    onDeleteFlashGallery
-FlashGallery    onUpdateFlashGallery
-FlashGallery    onAddFlashGalleryPost
-FlashGallery    onDeleteFlashGalleryPost
-FlashGallery    onUpdateFlashGalleryPost
-
-Forms           onAddForm
-Forms           onUpdateForm
-Forms           onDeleteForm
-Forms           onAddFormPost
-Forms           onUpdateFormPost
-Forms           onDeleteFormPost
-Forms           onAddFormPostAnswer
-Forms           onUpdateFormPostAnswer
-Forms           onDeleteFormPostAnswer
-
-Maps            onAddMap
-Maps            onDeleteMap
-Maps            onUpdateMap
-Maps            onAddMapPost
-Maps            onDeleteMapPost
-Maps            onUpdateMapPost
-
-Properties      onAddPropertyAmenityType
-Properties      onUpdatePropertyAmenity
-Properties      onDeletePropertyAmenity
-Properties      onAddPropertyAmenity
-Properties      onUpdatePropertyPost
-Properties      onDeletePropertyPost
-Properties      onAddPropertyPost
-Properties      onUpdateProperty
-Properties      onDeleteProperty
-Properties      onAddProperty
-Properties      onUpdatePropertyParent
-Properties      onDeletePropertyParent
-Properties      onAddPropertyParent
-Properties      onDeletePropertyAmenityType
-Properties      onUpdatePropertyAmenityType
-
-Store           onAddProductParent
-Store           onDeleteProductParent
-Store           onUpdatePropertyParent
-Store           onAddProductPost
-Store           onDeleteProductPost
-Store           onUpdateProductPost
-Store           onAddProductAttribute
-Store           onDeleteProductAttribute
-Store           onUpdateProductAttribute
-Store           onAddProductAttributeType
-Store           onDeleteProductAttributeType
-Store           onUpdateProductAttributeType
-Store           onAddProductBrand
-Store           onDeleteProductBrand
-Store           onUpdateProductBrand
-Store           onAddProductSale
-Store           onDeleteProductSale
-Store           onUpdateProductSale</code></pre>
+Gadget Shouters/Listeners are located on their respective Gadget pages.
 
 *Custom Listeners for Shouters*
 
