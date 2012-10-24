@@ -33,7 +33,11 @@ Core            onBeforeShouterCalled
 Core            onShouterCalled
 </code></pre>
 
-Gadget Shouters/Listeners are located on their respective Gadget pages.
+***
+
+*Gadget Shouters/Listeners*
+
+Shouters/Listeners that each Gadget provides are located on their respective Gadget pages.
 
 *Custom Listeners for Shouters*
 
