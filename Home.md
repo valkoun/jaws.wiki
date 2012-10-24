@@ -2,6 +2,8 @@ Welcome to the community-contributed documentation home of the [Jaws Project](ht
 
 # Getting Started
 
+***
+
 ### What is Jaws?
 
 Jaws is a Framework and Content Management System for building dynamic web sites.
@@ -11,8 +13,14 @@ web sites, but at the same time is Developer Friendly, it offers a simple and
 powerful framework to hack your own modules. Jaws is Free Software under the 
 LGPL for core parts and GPL for the rest.
 
+***
+
 ### Useful Links
 
+***
+
 ### The Big Picture
+
+***
 
 ### Downloading
