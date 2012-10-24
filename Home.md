@@ -1,9 +1,6 @@
-
 ***
 
 Welcome to the community-contributed documentation home of the [Jaws Project](http://jaws-project.com). This is your one stop resource for everything Jaws - covering everything from initial setup, to advanced customization and API integration. If it's not here, it doesn't exist.
-
-***
 
 # Getting Started
 
