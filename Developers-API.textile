@@ -39,6 +39,8 @@ Core            onShouterCalled
 
 Shouters/Listeners that each Gadget provides are located on their respective Gadget pages.
 
+***
+
 *Custom Listeners for Shouters*
 
 Shouters would be no good without Listeners to "subscribe" to the event that was shouted. Custom Listeners can be added to each site's:
