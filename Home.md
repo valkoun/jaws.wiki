@@ -4,7 +4,7 @@ Welcome to the community-contributed documentation home of the [Jaws Project](ht
 
 ### What is Jaws?
 
-**Jaws is a Framework and Content Management System for building dynamic web sites.** 
+Jaws is a Framework and Content Management System for building dynamic web sites.
 
 It aims to be User Friendly giving ease of use and lots of ways to customize 
 web sites, but at the same time is Developer Friendly, it offers a simple and 
