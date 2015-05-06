@@ -1,6 +1,6 @@
 # Introduction
 
-Themes determine the overall look and feel of Jaws applications. A theme consists of a uniquely named directory within the /themes directory containing stylesheets, images, and [template files](https://github.com/valkoun/jaws/wiki/Templates). A typical theme structure looks like the following: 
+Themes determine the overall look and feel of Jaws applications. A theme consists of a uniquely named directory within the `/themes` directory containing stylesheets, images, and [template files](https://github.com/valkoun/jaws/wiki/Templates). A typical theme structure looks like the following: 
 
 ![Typical Theme Directory Structure](http://chart.googleapis.com/chart?cht=gv&chs=350&chl=graph%7Bnodesep=.1;ranksep=.2;edge%5Bdir=forward%5D;%22/%22%5Bshape=tab,color=%220%200%20.9%22%5D;%22/%22--%22/data%22;%22/data%22%5Bshape=tab,color=%220%200%20.9%22%5D;%22/themes%22%5Bshape=tab,color=%220%200%20.9%22%5D;%22/data%22--%22/themes%22;%22/THEME_NAME%22%5Bshape=tab,style=filled,color=%22.6%20.3%20.9%22%5D;%22/themes%22--%22/THEME_NAME%22;%22/images%22%5Bshape=tab,color=%220%200%20.9%22,fontcolor=%220%200%20.5%22%5D;%22/THEME_NAME%22--%22/images%22%5Bstyle=dashed,color=%220%200%20.6%22%5D;%22Theme%20images%22%5Bshape=plaintext,fontcolor=%220%200%20.4%22%5D;%22/images%22--%22Theme%20images%22%5Bstyle=dashed,dir=none,color=%220%200%20.6%22%5D;%22/resources%22%5Bshape=tab,color=%220%200%20.9%22,fontcolor=%220%200%20.5%22%5D;%22/THEME_NAME%22--%22/resources%22%5Bstyle=dashed,color=%220%200%20.6%22%5D;%22Theme%20resources%22%5Bshape=plaintext,fontcolor=%220%200%20.4%22%5D;%22/resources%22--%22Theme%20resources%22%5Bstyle=dashed,dir=none,color=%220%200%20.6%22%5D;%22/GADGET_NAME%22%5Bshape=tab,color=%220%200%20.9%22,fontcolor=%220%200%20.5%22%5D;%22/THEME_NAME%22--%22/GADGET_NAME%22%5Bstyle=dashed,color=%220%200%20.6%22%5D;%22Template%20overrides%22%5Bshape=plaintext,fontcolor=%220%200%20.4%22%5D;%22/GADGET_NAME%22--%22Template%20overrides%22%5Bstyle=dashed,dir=none,color=%220%200%20.6%22%5D;%22Info.php%22%5Bshape=plaintext,width=1.4%5D;edge%5Bdir=none%5D;%22/THEME_NAME%22--%22Info.php%22;%22layout.html%22%5Bshape=plaintext%5D;%22Info.php%22--%22layout.html%22;%22style.css%22%5Bshape=plaintext%5D;%22layout.html%22--%22style.css%22;%22blog.css%22%5Bshape=plaintext%5D;%22style.css%22--%22blog.css%22;%22logo.png%22%5Bshape=plaintext%5D;%22blog.css%22--%22logo.png%22;%22icon.png%22%5Bshape=plaintext%5D;%22logo.png%22--%22icon.png%22;%7D&.png)
 
@@ -12,7 +12,7 @@ Every theme requires at least three files: **Info.php**, **layout.html** and **s
 
 ### Info.php
 
-Info.php is the configuration file with metadata that describes your theme. The following is an example Info.php:
+**Info.php** is the configuration file with metadata that describes your theme. The following is an example Info.php:
 
     <?php
     /**
@@ -52,7 +52,7 @@ Info.php is the configuration file with metadata that describes your theme. The 
 
 ### layout.html
 
-layout.html is the default HTML template file for your theme and it uses the [Jaws Template language](https://github.com/valkoun/jaws/wiki/Templates). The following is an example layout.html:
+**layout.html** is the default HTML [template file](https://github.com/valkoun/jaws/wiki/Templates) for your theme and it uses the [Jaws Template language](https://github.com/valkoun/jaws/wiki/Templates). The following is an example layout.html:
 
     <!-- BEGIN layout --><!DOCTYPE html>
     <html lang="{site-languages}">
@@ -109,4 +109,4 @@ layout.html is the default HTML template file for your theme and it uses the [Ja
 
 ### style.css
 
-style.css is the default CSS stylesheet for your theme. 
+**style.css** is the default CSS stylesheet for your theme. 
