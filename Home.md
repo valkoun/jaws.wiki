@@ -17,16 +17,16 @@ LGPL for core parts and GPL for the rest.
 
 Before diving into Jaws, you may find it useful to see the complete picture:
 
-    * **Gadgets** A gadget is a utility that you can put on a webpage. Some example gadgets are Blog, Menu, Pages... Gadgets can be easily installed/uninstalled, managed and displayed where you want. Jaws comes with a lot of gadgets, and the Jaws Community has created many additional gadgets.
-    * **Actions** are the activity that we want to take place (i.e: the Blog gadget allows you to view entries, to edit old ones, to comment on an entry, etc...). There are 4 main types of actions in Jaws:
+* **Gadgets** A gadget is a utility that you can put on a webpage. Some example gadgets are Blog, Menu, Pages... Gadgets can be easily installed/uninstalled, managed and displayed where you want. Jaws comes with a lot of gadgets, and the Jaws Community has created many additional gadgets.
+* **Actions** are the activity that we want to take place (i.e: the Blog gadget allows you to view entries, to edit old ones, to comment on an entry, etc...). There are 4 main types of actions in Jaws:
 
-        * **Normal Actions** are usually the main requests in a URL, i.e. the main purpose of a URL.
-        * **Layout Actions** are like mini gadget utilities that can be dragged and dropped onto different sections of the layout.
-        * **Admin Actions** are used for setting gadget admin properties.
-        * **Standalone Actions** don't require the overhead of loading Jaws core or layout files, and can be used for custom API endpoints, or outputting raw data formats (such as XML, JavaScript, etc)
-    * **Plugins** mainly modify the output of your site, and its behaviors can be combined with those of gadgets.
-    * **Templates** are files that represent the output of a gadget. The Jaws Template language is straight forward and templates can be created from any type of text file: HTML, JS, CSS, SVG, etc.
-    * **Themes** control the overall look and feel that will be displayed to the user: colors, fonts, the default template and so on. Jaws includes some cool themes, you can use them freely or use them as base for new ones. The Jaws Community has created many additional themes.
+  * **Normal Actions** are usually the main requests in a URL, i.e. the main purpose of a URL.
+  * **Layout Actions** are like mini gadget utilities that can be dragged and dropped onto different sections of the layout.
+  * **Admin Actions** are used for setting gadget admin properties.
+  * **Standalone Actions** don't require the overhead of loading Jaws core or layout files, and can be used for custom API endpoints, or outputting raw data formats (such as XML, JavaScript, etc)
+* **Plugins** mainly modify the output of your site, and its behaviors can be combined with those of gadgets.
+* **Templates** are files that represent the output of a gadget. The Jaws Template language is straight forward and templates can be created from any type of text file: HTML, JS, CSS, SVG, etc.
+* **Themes** control the overall look and feel that will be displayed to the user: colors, fonts, the default template and so on. Jaws includes some cool themes, you can use them freely or use them as base for new ones. The Jaws Community has created many additional themes.
 
 #### Dissecting a Jaws Link
 
@@ -36,10 +36,10 @@ Every link on a Jaws-based application follows the same format:
 
 Let’s analyze it:
 
-    * _controller.php_ is the controller that will execute the action. At the moment there are a couple of available controllers: **index.php** for the normal user, **admin.php** for the site admin and **rest.php** for REST API requests
-    * _gadgetName_ determines what gadget has been activated
-    * _actionName_ determines what action will be performed on the gadget
-    * _data1_, _value1_, etc are possible data needed to execute the action.
+* _controller.php_ is the controller that will execute the action. At the moment there are a couple of available controllers: **index.php** for the normal user, **admin.php** for the site admin and **rest.php** for REST API requests
+* _gadgetName_ determines what gadget has been activated
+* _actionName_ determines what action will be performed on the gadget
+* _data1_, _value1_, etc are possible data needed to execute the action.
 
 To see this more clearly, we can take a real example:
 
@@ -49,12 +49,12 @@ In this link we tell Jaws to execute the **ViewDate** action in the **Blog** gad
 
 #### Some benefits of Jaws design are:
 
-    * It’s easy add Gadgets to your site, with drag and drop layouts.
-    * It’s easy to change all site presentation with themes and template overrides.
-    * It's search engine and visitor-friendly by following best practices for web standards and built-in URL-rewriting.
-    * It's easy to engage with your visitors with social connections, comments, forms and more.
-    * It's easy to give access to who needs it with Access Control Lists
-    * It supports most relational databases (MySQL, MySQLi, PostgreSQL, Oracle, MSSQL, SQLite and more).
+* It’s easy add Gadgets to your site, with drag and drop layouts.
+* It’s easy to change all site presentation with themes and template overrides.
+* It's search engine and visitor-friendly by following best practices for web standards and built-in URL-rewriting.
+* It's easy to engage with your visitors with social connections, comments, forms and more.
+* It's easy to give access to who needs it with Access Control Lists
+* It supports most relational databases (MySQL, MySQLi, PostgreSQL, Oracle, MSSQL, SQLite and more).
 
 ***
 
