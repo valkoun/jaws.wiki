@@ -15,12 +15,18 @@ LGPL for core parts and GPL for the rest.
 
 ***
 
-### Useful Links
+### Community Contributions
+
+Here you'll find repositories for community-contributed [Gadgets](https://github.com/valkoun/jaws/wiki/Gadgets), [Themes](https://github.com/valkoun/jaws/wiki/Themes) and [Plugins](https://github.com/valkoun/jaws/wiki/Plugins) that make the Jaws Project better.
 
 ***
 
-### The Big Picture
+### Jaws Documentation
+
+We're also working on enhancing documentation for Jaws. Read the [User Documentation], or the [Developer Documentation]. 
 
 ***
 
 ### Downloading
+
+You can get just the community-contributed [Gadgets](https://github.com/valkoun/jaws-gadgets), just the [Themes](https://github.com/valkoun/jaws-themes) or just the [Plugins](https://github.com/valkoun/jaws-plugins). 
