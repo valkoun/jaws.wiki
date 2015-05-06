@@ -2,64 +2,64 @@
 
 Jaws uses its own template engine to generate output (i.e. HTML, JS, CSS, SVG, etc) from template files using a very simple and straight forward syntax. All processing (loops, if-then-else logic) and variable formatting is done via PHP in the Jaws code, which leads to better separation of layout and code, and a complex template syntax doesn't have to be learned. Template files can be any type of text file: HTML, JS, CSS, SVG, etc. In its simplest form, an example of an HTML template might look like the following:
 
-`<!-- BEGIN layout -->
-<!DOCTYPE html>
-<html lang="{site-languages}">
-<head>
-    <title>{site-title}</title>
-</head>
-<body>
-<div id="main"><!-- BEGIN main -->{main-content}<!-- END main --></div>
-<div id="sidebar"><!-- BEGIN sidebar -->{sidebar-content}<!-- END sidebar --></div>
-<div id="footer"><!-- BEGIN footer -->{footer-content}<!-- END footer --></div>
-</body>
-</html>
-<!-- END layout -->`
+    `<!-- BEGIN layout -->
+    <!DOCTYPE html>
+    <html lang="{site-languages}">
+    <head>
+        <title>{site-title}</title>
+    </head>
+    <body>
+        <div id="main"><!-- BEGIN main -->{main-content}<!-- END main --></div>
+        <div id="sidebar"><!-- BEGIN sidebar -->{sidebar-content}<!-- END sidebar --></div>
+        <div id="footer"><!-- BEGIN footer -->{footer-content}<!-- END footer --></div>
+    </body>
+    </html>
+    <!-- END layout -->`
 
 For most users, only these static template files need to be edited, and the Jaws code that loads the templates does the rest of the work. But for demonstrative purposes we can show how Jaws loads templates.
 
 At run-time, Jaws instructs the template engine to load this template file, repeat blocks, fill in variable values and output the complete template, in the case above, an HTML page. Some example Jaws code that loads this template file might look like the following:
 
-`// Initialize and load the template file
-$tpl = new Jaws_Template('/templates/');
-$tpl->Load('sample_template.html');
-
-// "layout" block, SetBlock() opens blocks, ParseBlock() closes them 
-$tpl->SetBlock('layout');
-$tpl->SetVariable('site-languages', $site_languages);
-$tpl->SetVariable('site-title', $site_title);
-
-// "main" block, notice the path-like strings for nested blocks
-$tpl->SetBlock('layout/main');
-$tpl->SetVariable('main-content', $main_content);
-$tpl->ParseBlock('layout/main');
-
-// "sidebar" block, blocks can be repeated to concatenate content 
-// $sidebar_gadgets = array of gadgets to add to sidebar;
-foreach ($sidebar_gadgets as $gadget_content) {
+    `// Initialize and load the template file
+    $tpl = new Jaws_Template('/templates/');
+    $tpl->Load('sample_template.html');
+    
+    // "layout" block, SetBlock() opens blocks, ParseBlock() closes them 
+    $tpl->SetBlock('layout');
+    $tpl->SetVariable('site-languages', $site_languages);
+    $tpl->SetVariable('site-title', $site_title);
+    
+    // "main" block, notice the path-like strings for nested blocks
+    $tpl->SetBlock('layout/main');
+    $tpl->SetVariable('main-content', $main_content);
+    $tpl->ParseBlock('layout/main');
+    
+    // "sidebar" block, blocks can be repeated to concatenate content 
+    // $sidebar_gadgets = array of gadgets to add to sidebar;
+    foreach ($sidebar_gadgets as $gadget_content) {
     $tpl->SetBlock('layout/sidebar');
     $tpl->SetVariable('sidebar-content', $gadget_content);
     $tpl->ParseBlock('layout/sidebar');
-}
+    }
 
-// "footer" block, here we load a template into the template
-$tpl->SetBlock('layout/footer');
+    // "footer" block, here we load a template into the template
+    $tpl->SetBlock('layout/footer');
 
-// Initialize another template used for the "footer" section
-// The "sample_footer.html" file is not shown for simplicity's sake.
-$footer_tpl = new Jaws_Template('/templates/');
-$footer_tpl->Load('sample_footer.html');
-$footer->SetBlock('footer');
-$footer->SetVariable('footer_copyright', "Site owner, 2013");
-$footer->ParseBlock('footer');
-$footer_content = $footer_tpl->Get();
-
-$tpl->SetVariable('footer-content', $footer_content);
-$tpl->ParseBlock('layout/footer');
-
-// Parse the first block we opened.             
-$tpl->ParseBlock('layout');
-return $tpl->Get();`
+    // Initialize another template used for the "footer" section
+    // The "sample_footer.html" file is not shown for simplicity's sake.
+    $footer_tpl = new Jaws_Template('/templates/');
+    $footer_tpl->Load('sample_footer.html');
+    $footer->SetBlock('footer');
+    $footer->SetVariable('footer_copyright', "Site owner, 2013");
+    $footer->ParseBlock('footer');
+    $footer_content = $footer_tpl->Get();
+    
+    $tpl->SetVariable('footer-content', $footer_content);
+    $tpl->ParseBlock('layout/footer');
+    
+    // Parse the first block we opened.             
+    $tpl->ParseBlock('layout');
+    return $tpl->Get();`
 
 ## Details
 
