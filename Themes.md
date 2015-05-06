@@ -79,29 +79,39 @@ Every theme requires at least three files: **Info.php**, **layout.html** and **s
                     <div id="first_header">
                             <!-- BEGIN first_header -->{ELEMENT}<!-- END first_header -->
                     </div>
-                    <div id="top_header">
+                    <header>
+                        <div id="top_header">
                             <h1><a href="{site-url}">{site-name}</a></h1>
                             <p>{site-slogan}</p>
-                    </div>
+                        </div>
+                    </header>
                     <div id="header">
                             <!-- BEGIN header -->{ELEMENT}<!-- END header -->
                     </div>
                     <div id="main-section">
-                            <div id="main">
+                        <section>
+                            <article>        
+                                <div id="main">
                                     {PAGE_TITLE}
                                     <!-- BEGIN main -->{ELEMENT}<!-- END main -->
-                            </div>
-                            <div id="bar2">
+                                </div>
+                            </article>
+                            <aside>
+                                <div id="bar2">
                                     <!-- BEGIN bar2 narrow="yes" -->{ELEMENT}<!-- END bar2 -->
-                            </div>
+                                </div>
+                            </aside>
+                        </section>
                     </div>
                     <div id="footer">
                             <!-- BEGIN footer -->{ELEMENT}<!-- END footer -->
                     </div>
-                    <div id="sub_footer">
-                        <span id="sub-footer-site"><p><strong>{site-name}</strong><br />{site-slogan}</p></span>
-                        <span id="sub-footer-copyright"><p>Copyright &#169; {site-copyright}. All Rights Reserved.</p></span>
-                    </div>
+                    <footer>
+                        <div id="sub_footer">
+                            <span id="sub-footer-site"><p><strong>{site-name}</strong><br />{site-slogan}</p></span>
+                            <span id="sub-footer-copyright"><p>Copyright &#169; {site-copyright}. All Rights Reserved.</p></span>
+                        </div>
+                    </footer>
     </div>
     {STATISTICS}
     </body>
