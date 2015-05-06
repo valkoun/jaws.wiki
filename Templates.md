@@ -2,7 +2,7 @@
 
 Jaws uses its own template engine to generate output (i.e. HTML, JS, CSS, SVG, etc) from template files using a very simple and straight forward syntax. All processing (loops, if-then-else logic) and variable formatting is done via PHP in the Jaws code, which leads to better separation of layout and code, and a complex template syntax doesn't have to be learned. Template files can be any type of text file: HTML, JS, CSS, SVG, etc. In its simplest form, an example of an HTML template might look like the following:
 
-    `<!-- BEGIN layout -->
+    <!-- BEGIN layout -->
     <!DOCTYPE html>
     <html lang="{site-languages}">
     <head>
@@ -14,13 +14,13 @@ Jaws uses its own template engine to generate output (i.e. HTML, JS, CSS, SVG, e
         <div id="footer"><!-- BEGIN footer -->{footer-content}<!-- END footer --></div>
     </body>
     </html>
-    <!-- END layout -->`
+    <!-- END layout -->
 
 For most users, only these static template files need to be edited, and the Jaws code that loads the templates does the rest of the work. But for demonstrative purposes we can show how Jaws loads templates.
 
 At run-time, Jaws instructs the template engine to load this template file, repeat blocks, fill in variable values and output the complete template, in the case above, an HTML page. Some example Jaws code that loads this template file might look like the following:
 
-    `// Initialize and load the template file
+    // Initialize and load the template file
     $tpl = new Jaws_Template('/templates/');
     $tpl->Load('sample_template.html');
     
@@ -59,7 +59,7 @@ At run-time, Jaws instructs the template engine to load this template file, repe
     
     // Parse the first block we opened.             
     $tpl->ParseBlock('layout');
-    return $tpl->Get();`
+    return $tpl->Get();
 
 ## Details
 
